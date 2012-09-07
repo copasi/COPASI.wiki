@@ -1,1 +1,1 @@
-Welcome to the COPASI wiki!
+Information about the COPASI project can be found at: [www.copasi.org](http://www.copasi.org)
