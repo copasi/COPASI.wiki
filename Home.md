@@ -1,1 +1,1 @@
-Information about the COPASI project can be found at: [www.copasi.org](http://www.copasi.org)
+Information about the COPASI project can be found at: [www.copasi.org](http://copasi.org)
